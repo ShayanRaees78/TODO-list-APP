@@ -1,0 +1,94 @@
+*{
+  padding: 0%;
+  margin: 0%;
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: #161814;
+  border-radius: 10px;
+}
+ul{
+  display: flex;
+  list-style: none;
+  gap: 10px;
+  cursor: pointer;
+  text-transform: capitalize;
+  color: rgb(227, 215, 215);
+}
+h2 {
+  color: rgb(117, 20, 20);
+  background-color: antiquewhite;
+  padding: 10px;
+  display: inline-block;
+  border-radius: 10px;
+}
+h3 {
+  color: white;
+  background-color: rgb(126, 116, 104);
+  padding: 10px;
+  display: inline-block;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+.btn {
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin-left: 10px;
+  size: 20px;
+  transition:smooth 0.3s scale(1.1);
+}
+form {
+  margin-top: 20px;
+}
+input[type="text"] {
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  margin-left: auto;
+}
+ol {
+  margin-top: 20px;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: rgb(126, 116, 104);
+  margin-right: auto;
+  margin-left: auto;
+  gap: 10px;
+  cursor: text;
+  border-radius: 10px;
+}
+ol li {
+  margin-bottom: 10px;
+  color: white;
+  display: flex;
+}
+.btn-primary, .btn-danger {
+  margin-left: 180vh;
+}
+.task-list {
+  margin-top: 20px;
+  font-size: 24px;
+  color:white;
+  text-align: left;
+  background-color: royalblue;
+  display: inline-block;
+  padding: 15px;
+  cursor: default;
+  border-radius: 10px;
+  gap: 10px;
+}
+.list-group-item {
+  display: flex;
+  -ms-text-combine-horizontal: all;
+}
